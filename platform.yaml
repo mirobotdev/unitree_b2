@@ -87,7 +87,7 @@ components:
     source: https://github.com/unitreerobotics/unitree_ros
     branch: master
     include: submodule
-    upstream_commit: 9f64f72886f224f1b9fb040aac9fa80c68864c99
+    upstream_commit: 42af0795621533717003885bdcbe1c88266a1ce4
     license: BSD-3-Clause
   - name: unitree_slam
     role: slam_navigation_client   # client for Unitree's on-robot SLAM/navigation service
